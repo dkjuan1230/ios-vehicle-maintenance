@@ -1,0 +1,4 @@
+// Mirrors Android until the backend assigns separate iOS values.
+LOGIN_TERMINAL = 2
+IOS_VERSION_ID =
+#include? "Local.xcconfig"

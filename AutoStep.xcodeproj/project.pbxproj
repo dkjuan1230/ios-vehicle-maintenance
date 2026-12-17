@@ -1,0 +1,337 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		000000000000000000000064 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "API.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000065 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "AutoStepApp.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000066 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Controls.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000067 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Dictation.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000068 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Editor.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000069 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Library.swift";
+			sourceTree = "<group>";
+		};
+		00000000000000000000006A = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Models.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000032 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			path = "Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		000000000000000000000033 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "AutoStepTests.swift";
+			sourceTree = "<group>";
+		};
+		000000000000000000000034 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xcconfig";
+			path = "Config.xcconfig";
+			sourceTree = "<group>";
+		};
+		000000000000000000000035 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "wrapper.application";
+			path = "AutoStep.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000036 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "wrapper.cfbundle";
+			path = "AutoStepTests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		000000000000000000000037 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			path = "Info.plist";
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 = {
+			isa = "PBXGroup";
+			children = (000000000000000000000064, 000000000000000000000065, 000000000000000000000066, 000000000000000000000067, 000000000000000000000068, 000000000000000000000069, 00000000000000000000006A, 000000000000000000000032, 000000000000000000000037, );
+			sourceTree = "<group>";
+			path = "AutoStep";
+		};
+		000000000000000000000004 = {
+			isa = "PBXGroup";
+			children = (000000000000000000000033, );
+			sourceTree = "<group>";
+			path = "AutoStepTests";
+		};
+		000000000000000000000005 = {
+			isa = "PBXGroup";
+			children = (000000000000000000000035, 000000000000000000000036, );
+			sourceTree = "<group>";
+			name = "Products";
+		};
+		000000000000000000000002 = {
+			isa = "PBXGroup";
+			children = (000000000000000000000003, 000000000000000000000004, 000000000000000000000034, 000000000000000000000005, );
+			sourceTree = "<group>";
+		};
+		00000000000000000000000B = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				SDKROOT = "iphoneos";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CODE_SIGN_STYLE = "Automatic";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				ENABLE_TESTABILITY = "YES";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+			};
+		};
+		00000000000000000000000C = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				SDKROOT = "iphoneos";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				CODE_SIGN_STYLE = "Automatic";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = "NO";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+			};
+		};
+		00000000000000000000000A = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (00000000000000000000000B, 00000000000000000000000C, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000001 = {
+			isa = "PBXProject";
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				LastUpgradeCheck = "1600";
+			};
+			buildConfigurationList = 00000000000000000000000A;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			knownRegions = ("zh-Hans", "en", "Base", );
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000005;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000006, 000000000000000000000007, );
+		};
+		0000000000000000000000C8 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000064;
+		};
+		0000000000000000000000C9 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000065;
+		};
+		0000000000000000000000CA = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000066;
+		};
+		0000000000000000000000CB = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000067;
+		};
+		0000000000000000000000CC = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000068;
+		};
+		0000000000000000000000CD = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000069;
+		};
+		0000000000000000000000CE = {
+			isa = "PBXBuildFile";
+			fileRef = 00000000000000000000006A;
+		};
+		00000000000000000000003C = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (0000000000000000000000C8, 0000000000000000000000C9, 0000000000000000000000CA, 0000000000000000000000CB, 0000000000000000000000CC, 0000000000000000000000CD, 0000000000000000000000CE, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003D = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003F = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000032;
+		};
+		00000000000000000000003E = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (00000000000000000000003F, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000015 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				INFOPLIST_FILE = "AutoStep/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhst.autostep";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			baseConfigurationReference = 000000000000000000000034;
+		};
+		000000000000000000000016 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				INFOPLIST_FILE = "AutoStep/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhst.autostep";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			baseConfigurationReference = 000000000000000000000034;
+		};
+		000000000000000000000014 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (000000000000000000000015, 000000000000000000000016, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000006 = {
+			isa = "PBXNativeTarget";
+			name = "AutoStep";
+			productName = "AutoStep";
+			productReference = 000000000000000000000035;
+			productType = "com.apple.product-type.application";
+			buildPhases = (00000000000000000000003C, 00000000000000000000003D, 00000000000000000000003E, );
+			buildConfigurationList = 000000000000000000000014;
+			buildRules = ();
+			dependencies = ();
+		};
+		000000000000000000000046 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 000000000000000000000001;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000006;
+			remoteInfo = "AutoStep";
+		};
+		000000000000000000000047 = {
+			isa = "PBXTargetDependency";
+			target = 000000000000000000000006;
+			targetProxy = 000000000000000000000046;
+		};
+		000000000000000000000041 = {
+			isa = "PBXBuildFile";
+			fileRef = 000000000000000000000033;
+		};
+		000000000000000000000040 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (000000000000000000000041, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000042 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000043 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000001F = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhst.autostep.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AutoStep.app/AutoStep";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+			};
+		};
+		000000000000000000000020 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = "YES";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhst.autostep.tests";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AutoStep.app/AutoStep";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+			};
+		};
+		00000000000000000000001E = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (00000000000000000000001F, 000000000000000000000020, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		000000000000000000000007 = {
+			isa = "PBXNativeTarget";
+			name = "AutoStepTests";
+			productName = "AutoStepTests";
+			productReference = 000000000000000000000036;
+			productType = "com.apple.product-type.bundle.unit-test";
+			buildPhases = (000000000000000000000040, 000000000000000000000042, 000000000000000000000043, );
+			buildConfigurationList = 00000000000000000000001E;
+			buildRules = ();
+			dependencies = (000000000000000000000047, );
+		};
+	};
+	rootObject = 000000000000000000000001;
+}
