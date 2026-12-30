@@ -1,10 +1,10 @@
 # AutoStep for iOS
 
-[中文说明 · iPhone 维修工序记录](#中文说明)
+[English](#english) · [日本語](#日本語) · [中文说明 · iPhone 维修工序记录](#中文说明)
+
+## English
 
 SwiftUI workshop recorder for iPhone with photo capture, dictation, timers, local drafts and upload recovery.
-
-Android 版と同じ整備記録の流れを SwiftUI で実装しています。作業中の下書きと送信中の記録を分け、写真ごとに送信状態を保存します。
 
 <img src="docs/screens/editor.jpg" width="34%" alt="iPhone step editor and timer controls"> <img src="docs/screens/menu.jpg" width="34%" alt="iPhone menu for history and settings">
 
@@ -30,10 +30,6 @@ flowchart TD
 
 [Editor.submit](AutoStep/Editor.swift) skips photos with a remote URL. After each successful upload it saves the updated copy through [Library](AutoStep/Library.swift). If the server acknowledges submission and the local write then fails, the editor warns the user against sending the record again.
 
-### 実装の見どころ
-
-送信中は記録のコピーを使います。写真に送信先の URL があれば再送を省きます。サーバーへの登録後に端末への保存だけが失敗した場合は、重複登録を防ぐために再送しないよう案内します。
-
 Open [AutoStep.xcodeproj](AutoStep.xcodeproj) in Xcode 16 or newer. Select the AutoStep scheme and an iOS 17+ simulator. Configure your own signing team and bundle identifier for a physical device. Use Product → Test for [the test target](AutoStepTests).
 
 ## Code map
@@ -46,6 +42,22 @@ Open [AutoStep.xcodeproj](AutoStep.xcodeproj) in Xcode 16 or newer. Select the A
 The API base is `https://api.example.invalid`. Use your own compatible test service for login and submission. [Local.xcconfig.example](Local.xcconfig.example) documents optional settings. Copy it to Local.xcconfig locally if needed. Never commit credentials. Production signing and service configuration are excluded. The app icon is a generic replacement.
 
 The project structure and property list were checked on Windows. Xcode compilation, tests and device behavior are unverified.
+
+---
+
+## 日本語
+
+Android 版と同じ整備記録の流れを SwiftUI で実装しています。作業中の下書きと送信中の記録を分け、写真ごとに送信状態を保存します。
+
+### 実装の見どころ
+
+送信中は記録のコピーを使います。写真に送信先の URL があれば再送を省きます。サーバーへの登録後に端末への保存だけが失敗した場合は、重複登録を防ぐために再送しないよう案内します。
+
+### 実行環境
+
+Xcode 16 以上で [AutoStep.xcodeproj](AutoStep.xcodeproj) を開き、AutoStep スキームと iOS 17 以上のシミュレーターを選択します。**Product → Test** で[テスト](AutoStepTests)を実行できます。ログインと送信には対応するテストサーバーが必要です。
+
+[ローカル保存](AutoStep/Library.swift)と[通信処理](AutoStep/API.swift)を見比べると、登録結果と端末の状態を区別する箇所を確認できます。Windows での構成確認のみで、Xcode でのビルドと実機動作は未検証です。
 
 ---
 
