@@ -1,5 +1,7 @@
 # AutoStep for iOS
 
+[中文说明 · iPhone 维修工序记录](#中文说明)
+
 SwiftUI workshop recorder for iPhone with photo capture, dictation, timers, local drafts and upload recovery.
 
 Android 版と同じ整備記録の流れを SwiftUI で実装しています。作業中の下書きと送信中の記録を分け、写真ごとに送信状態を保存します。
@@ -44,3 +46,15 @@ Open [AutoStep.xcodeproj](AutoStep.xcodeproj) in Xcode 16 or newer. Select the A
 The API base is `https://api.example.invalid`. Use your own compatible test service for login and submission. [Local.xcconfig.example](Local.xcconfig.example) documents optional settings. Copy it to Local.xcconfig locally if needed. Never commit credentials. Production signing and service configuration are excluded. The app icon is a generic replacement.
 
 The project structure and property list were checked on Windows. Xcode compilation, tests and device behavior are unverified.
+
+---
+
+## 中文说明
+
+AutoStep 的 iOS 版使用 SwiftUI，把维修过程拆成可拍照、口述和计时的步骤。未完成的工序可以保存到本机，提交时使用记录副本，并逐张保存照片的上传状态。
+
+**如果服务器已登记成功，手机却没能保存结果怎么办？** 应用会提示用户避免重复提交。对于已经拿到远端地址的照片，后续上传可以跳过。可以对照[记录模型](AutoStep/Models.swift)、[本地存储](AutoStep/Library.swift)和[服务接口](AutoStep/API.swift)查看处理流程。
+
+用 Xcode 16 或更新版本打开 [AutoStep.xcodeproj](AutoStep.xcodeproj)，选择 AutoStep 和 iOS 17 及以上模拟器。登录与提交需要自备兼容测试服务，真机运行还需配置签名。可用 **Product → Test** 运行[测试](AutoStepTests)。
+
+原项目仅在 Windows 上检查过工程结构和属性列表，尚未验证 Xcode 编译、测试及真机表现。
